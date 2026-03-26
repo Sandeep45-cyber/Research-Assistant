@@ -1,0 +1,14 @@
+venv/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+chroma_db/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+README.md
+LICENSE
+*.md

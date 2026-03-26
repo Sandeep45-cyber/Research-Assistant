@@ -7,3 +7,6 @@ chroma_db/
 *.egg-info/
 dist/
 build/
+
+# Docker
+docker-compose.override.yml

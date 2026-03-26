@@ -1,13 +1,14 @@
 """
 Streamlit Frontend — Research Assistant UI.
 """
+import os
 import streamlit as st
 import httpx
 import time
 import json
 
 # ── Configuration ────────────────────────────────────────────────
-API_BASE = "http://localhost:8000/api"
+API_BASE = os.getenv("API_BASE", "http://localhost:8000/api")
 
 st.set_page_config(
     page_title="🔬 Research Assistant",

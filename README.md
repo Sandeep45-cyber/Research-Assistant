@@ -145,6 +145,43 @@ Open your browser at **http://localhost:8501**
 
 ---
 
+## Docker (Recommended)
+
+### Prerequisites
+
+- [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
+
+### 1. Configure environment variables
+
+```bash
+cp .env.example .env
+# Edit .env with your AWS credentials and Groq API key
+```
+
+### 2. Build and run
+
+```bash
+docker-compose up --build
+```
+
+This starts two containers:
+
+| Service | URL | Description |
+|---------|-----|-------------|
+| **Backend** | `http://localhost:8000` | FastAPI API |
+| **Frontend** | `http://localhost:8501` | Streamlit UI |
+
+### 3. Stop
+
+```bash
+docker-compose down          # stop containers (data persists)
+docker-compose down -v       # stop containers AND delete ChromaDB data
+```
+
+> **Note:** ChromaDB data is stored in a named Docker volume (`ragapp-chroma-data`) and persists across restarts.
+
+---
+
 ## AWS IAM Permissions Required
 
 Create an IAM user with the following managed policies:
